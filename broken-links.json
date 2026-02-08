@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-02-08T17:21:40.946Z",
+  "totalBroken": 2,
+  "links": [
+    {
+      "name": "AdoptAPet",
+      "url": "https://www.adoptapet.com/public/apis/pet_list.html",
+      "status": 401,
+      "error": "HTTP 401"
+    },
+    {
+      "name": "Cataas",
+      "url": "https://cataas.com/",
+      "status": 404,
+      "error": "HTTP 404"
+    }
+  ]
+}
